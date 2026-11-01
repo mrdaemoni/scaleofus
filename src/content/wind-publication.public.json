@@ -40,7 +40,9 @@
       "pages": 64,
       "format": "Clothbound hardcover",
       "dimensions": "5½ × 8½ inches",
-      "forSale": true
+      "forSale": true,
+      "shippingStartsOn": "2026-11-16",
+      "shippingNotice": "Orders placed now will ship starting November 16."
     }
   }
 }

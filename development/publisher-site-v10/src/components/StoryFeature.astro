@@ -3,6 +3,7 @@ import BookGallery from './BookGallery.astro';
 import '../styles/reflections.css';
 import DrawnArt from './DrawnArt.astro';
 import PurchaseButton from './PurchaseButton.astro';
+import ShippingNotice from './ShippingNotice.astro';
 import { windSlug } from '../data/stories';
 import { windEdition } from '../data/edition';
 import checkout from '../../../../src/content/checkout.public.json';
@@ -25,6 +26,7 @@ const checkoutHref = checkoutReview && !checkout.enabled ? '/order/review/' : '/
         <div id={purchaseHere ? 'purchase' : undefined}><div class="purchase-actions"><PurchaseButton href={checkoutHref}>{checkout.enabled ? 'Buy the book' : checkoutReview ? 'Preview an order' : 'View the printed edition'}</PurchaseButton>
           <a class="purchase-button pdf-download" href={`/books/${windSlug}/The-Boy-Who-Tried-to-Catch-the-Wind.pdf`} download="The-Boy-Who-Tried-to-Catch-the-Wind.pdf">Download the free PDF</a>
           </div>
+          <ShippingNotice />
           {purchaseHere && <p class="subtle purchase-note">Signed hardcover · $75 + $12 US shipping. One copy per order.</p>}
         </div>
       </div>

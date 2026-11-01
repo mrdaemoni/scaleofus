@@ -22,6 +22,8 @@ export const windPublication = {
   immersiveFirstPublished: canonicalBook.digital.englishImmersiveFirstPublished,
   printPublicationDate: canonicalBook.print.printPublicationDate,
   printPublicationLabel: canonicalBook.print.publicationLabel,
+  shippingStartsOn: canonicalBook.print.shippingStartsOn,
+  shippingNotice: canonicalBook.print.shippingNotice,
   audience: canonicalBook.audience,
   printLanguage: canonicalBook.print.language,
   digitalLanguages: canonicalBook.digital.languages,

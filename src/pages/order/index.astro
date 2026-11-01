@@ -1,6 +1,7 @@
 ---
 import Publisher from '../../../development/publisher-site-v10/src/layouts/Publisher.astro';
 import checkout from '../../content/checkout.public.json';
+import ShippingNotice from '../../../development/publisher-site-v10/src/components/ShippingNotice.astro';
 import {windPublication} from '../../content/publication';
 for(const url of [checkout.oneCopyUrl]) {
   if(!/^https:\/\/buy\.stripe\.com\/[A-Za-z0-9]+$/.test(url))throw new Error('Checkout must use a verified hosted Stripe link.');
@@ -12,8 +13,8 @@ const options=[{quantity:1,url:checkout.oneCopyUrl}];
     <div class="edition"><img src="/edition/book-title-page.png" alt="Open book showing a blue endpaper and the handwritten title page" width="408" height="601"/><p class="eyebrow">SIGNED CLOTHBOUND HARDCOVER</p><h1>{windPublication.title}</h1><p>Written and illustrated by {windPublication.author}</p><p>English · 64 pages · 5½ × 8½ inches</p><a href="/stories/the-boy-who-tried-to-catch-the-wind/">← Back to the book</a></div>
     <div class="order-options"><h2>A copy of<br/><em>your own.</em></h2><p>A signed clothbound hardcover.</p>
       {!checkout.enabled && <p class="opening-note" role="status">Orders are temporarily paused.</p>}
-      <div class="copy-options">{options.map(({quantity,url})=><div class="copy-option"><h3>{quantity===1?'One signed copy':'Two signed copies'}</h3><p class="option-total">${checkout.priceUsd*quantity}</p><p class="option-breakdown">+ ${checkout.shippingUsd} US shipping<br/>Applicable sales tax at checkout</p>{checkout.enabled ? <a class="purchase-button" href={url}>Continue to checkout →</a> : <button class="purchase-button" type="button" disabled>Orders paused</button>}</div>)}</div>
-      <p class="dispatch-note">US delivery only. Dispatch within five business days, with tracking sent after shipment. One copy per order.</p><p class="support-links"><a href="/help/#delivery">Shipping details</a> · <a href="/help/#returns">Returns & damage</a> · <a href="/help/#contact">Contact</a></p>
+      <div class="copy-options">{options.map(({quantity,url})=><div class="copy-option"><h3>{quantity===1?'One signed copy':'Two signed copies'}</h3><p class="option-total">${checkout.priceUsd*quantity}</p><p class="option-breakdown">+ ${checkout.shippingUsd} US shipping<br/>Applicable sales tax at checkout</p>{checkout.enabled ? <a class="purchase-button" href={url}>Continue to checkout →</a> : <button class="purchase-button" type="button" disabled>Orders paused</button>}<ShippingNotice /></div>)}</div>
+      <p class="dispatch-note">US delivery only. Tracking sent after shipment. One copy per order.</p><p class="support-links"><a href="/help/#delivery">Shipping details</a> · <a href="/help/#returns">Returns & damage</a> · <a href="/help/#contact">Contact</a></p>
     </div>
   </section>
 </Publisher>
