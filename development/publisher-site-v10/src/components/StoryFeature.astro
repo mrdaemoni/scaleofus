@@ -4,6 +4,7 @@ import '../styles/reflections.css';
 import DrawnArt from './DrawnArt.astro';
 import PurchaseButton from './PurchaseButton.astro';
 import ShippingNotice from './ShippingNotice.astro';
+import StreamingLinks from './StreamingLinks.astro';
 import { windSlug } from '../data/stories';
 import { windEdition } from '../data/edition';
 import checkout from '../../../../src/content/checkout.public.json';
@@ -29,6 +30,7 @@ const checkoutHref = checkoutReview && !checkout.enabled ? '/order/review/' : '/
           <ShippingNotice />
           {purchaseHere && <p class="subtle purchase-note">Signed hardcover · $75 + $12 US shipping. One copy per order.</p>}
         </div>
+        <StreamingLinks />
       </div>
     </div>
   </div>
