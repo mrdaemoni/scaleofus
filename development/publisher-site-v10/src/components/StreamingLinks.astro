@@ -5,11 +5,11 @@
   </div>
   <div class="streaming-links">
     <a href="https://open.spotify.com/show/6kPwcKECS6bLFFHOFy8bi9" target="_blank" rel="noopener noreferrer" aria-label="Listen to The Boy Who Tried to Catch the Wind on Spotify">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-3a8 8 0 0 1 16 0v3M4 12H3v7h4v-7H4Zm16 0h1v7h-4v-7h3Z" /></svg>
+      <span class="brand-icon" aria-hidden="true"><img class="spotify-icon" src="/images/brands/spotify-icon-black.svg" alt="" width="236" height="225" /></span>
       <span><strong>Listen on Spotify</strong><small>The audiobook</small></span>
     </a>
     <a href="https://www.youtube.com/watch?v=n46a1w8cGqM" target="_blank" rel="noopener noreferrer" aria-label="Watch The Boy Who Tried to Catch the Wind with moving illustrations on YouTube">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4" /><path d="m10 9 6 3-6 3Z" /></svg>
+      <span class="brand-icon" aria-hidden="true"><img class="youtube-icon" src="/images/brands/youtube-icon-black.png" alt="" width="1255" height="1075" /></span>
       <span><strong>Watch on YouTube</strong><small>With moving illustrations</small></span>
     </a>
   </div>
@@ -23,7 +23,10 @@
   .streaming-links a { display:flex; align-items:center; gap:.6rem; padding:.85rem .75rem; min-height:5rem; border:1px solid var(--line); border-radius:.45rem; background:var(--wash); color:var(--heading); text-decoration:none; transition:background .15s ease,border-color .15s ease; }
   .streaming-links a:hover { background:var(--blush); border-color:var(--accent); }
   .streaming-links a:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
-  .streaming-links svg { width:1.35rem; height:1.35rem; flex-shrink:0; fill:none; stroke:currentColor; stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round; }
+  .streaming-links .brand-icon { display:grid; place-items:center; width:3.25rem; height:2.8rem; flex-shrink:0; }
+  .brand-icon img { display:block; height:auto; }
+  .brand-icon .spotify-icon { width:1.625rem; }
+  .brand-icon .youtube-icon { width:3.25rem; }
   .streaming-links span { display:grid; gap:.25rem; }
   .streaming-links strong { font-family:var(--sans); font-size:.95rem; font-weight:500; line-height:1.4; }
   .streaming-links small { font-family:var(--sans); font-size:.875rem; color:var(--muted); line-height:1.4; }

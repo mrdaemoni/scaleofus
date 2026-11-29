@@ -1,0 +1,22 @@
+[
+  {
+    "file": "public/images/brands/spotify-icon-black.svg",
+    "officialSource": "https://developer.spotify.com/documentation/design",
+    "download": "https://developer.spotify.com/images/guidelines/design/2024-spotify-logo-icon.zip",
+    "archiveMember": "Primary_Logo_Black_RGB.svg",
+    "sha256": "5595afea0e6f009b1dd8529511204d0fd5ca035e49c85409d1697063b3c27a05",
+    "bytes": 1242,
+    "alterations": "None; official digital black/monochrome file, displayed at proportional size",
+    "retrieved": "2026-11-28"
+  },
+  {
+    "file": "public/images/brands/youtube-icon-black.png",
+    "officialSource": "https://brand.youtube/youtube-icon/",
+    "download": "https://www.gstatic.com/marketing-cms/78/29/3e68a1414bb28d0b7e47b44c3c91/youtube-icon.zip",
+    "archiveMember": "YouTube_Icon/Digital/02 Almost Black/yt_icon_almostblack_digital.png",
+    "sha256": "b3d0f71c6d094af85651f918e69a66210dbcee23e5382511935b5ab9ca47b266",
+    "bytes": 15523,
+    "alterations": "None; official digital black/monochrome file, displayed at proportional size",
+    "retrieved": "2026-11-28"
+  }
+]
