@@ -6,7 +6,7 @@
     "archiveMember": "Primary_Logo_Black_RGB.svg",
     "sha256": "5595afea0e6f009b1dd8529511204d0fd5ca035e49c85409d1697063b3c27a05",
     "bytes": 1242,
-    "alterations": "None; official digital black/monochrome file, displayed at proportional size",
+    "alterations": "Source file unchanged; displayed proportionally as a CSS alpha mask in owner-requested mauve #bd89a5",
     "retrieved": "2026-11-28"
   },
   {
@@ -16,7 +16,7 @@
     "archiveMember": "YouTube_Icon/Digital/02 Almost Black/yt_icon_almostblack_digital.png",
     "sha256": "b3d0f71c6d094af85651f918e69a66210dbcee23e5382511935b5ab9ca47b266",
     "bytes": 15523,
-    "alterations": "None; official digital black/monochrome file, displayed at proportional size",
+    "alterations": "Source file unchanged; displayed proportionally as a CSS alpha mask in owner-requested mauve #bd89a5",
     "retrieved": "2026-11-28"
   }
 ]
